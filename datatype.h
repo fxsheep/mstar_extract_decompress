@@ -208,7 +208,7 @@
 /* Primitive types                                                              */
 /********************************************************************************/
 
-#if defined (__aeon__) || defined (__mips__) || defined (__arm__)
+#if defined (__aeon__) || defined (__mips__) || defined (__arm__) || defined (__i386__)
 
     #define WORDS_LITTLEENDIAN
 
@@ -254,7 +254,7 @@
     typedef S16  FAST_S16;
     typedef S32  FAST_S32;
 
-#elif defined (__aarch64__)
+#elif defined (__aarch64__) || defined(__amd64__)
 
     #define WORDS_LITTLEENDIAN
 
